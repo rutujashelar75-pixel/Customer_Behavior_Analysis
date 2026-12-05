@@ -41,7 +41,7 @@ The dataset contains 3,900 purchase records and 18 columns.
 ## Tools & Technologies
 
 - **Python:** Pandas, NumPy
-- **PostgreSQL:** SQL queries, aggregations, joins and customer analysis
+- **MySQL:** SQL queries, aggregations, joins and customer analysis
 - **Power BI:** Interactive dashboards and data visualization
 - **Jupyter Notebook:** Data cleaning and exploratory data analysis
 
@@ -99,12 +99,12 @@ The dashboard helps explore:
 ## Project Deliverables
 
 - Python data analysis notebook
-- PostgreSQL analysis queries
+- MySQL analysis queries
 - Power BI interactive dashboard
 - Project documentation
 
 ## Conclusion
 
-This project demonstrates an end-to-end data analytics workflow using Python, PostgreSQL and Power BI.
+This project demonstrates an end-to-end data analytics workflow using Python, MySQL and Power BI.
 
 By analyzing customer transactions, spending patterns, product preferences, discount usage and subscription behavior, the project provides insights that can help businesses improve customer engagement and make informed marketing decisions.
